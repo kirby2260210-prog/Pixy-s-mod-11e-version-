@@ -1,0 +1,17 @@
+{
+	"required": true,
+	"package": "com.pixysmod.mixin",
+	"compatibilityLevel": "JAVA_25",
+	"client": [
+		"EntityMixin",
+		"EntityRendererMixin",
+		"LevelRendererMixin",
+		"MinecraftMixin"
+	],
+	"injectors": {
+		"defaultRequire": 1
+	},
+	"overwrites": {
+		"requireAnnotations": true
+	}
+}
